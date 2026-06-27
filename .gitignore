@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data files
+raw_superstore.csv
+global_superstore.csv
+
+# Tableau temporary and recovery files
+*.twbr
+hyperd.log
+temp_extract_dir/
+
+# OS generated files
+.DS_Store
+Thumbs.db

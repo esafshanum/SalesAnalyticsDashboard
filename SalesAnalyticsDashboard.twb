@@ -1,0 +1,3080 @@
+<?xml version='1.0' encoding='utf-8'?>
+<workbook xmlns:ns0="http://www.tableausoftware.com/xml/user" original-version="18.1" source-build="2023.2.1 (20232.23.0805.0415)" source-platform="win" version="18.1" xml:base="https://vizhub">
+  <document-format-change-manifest>
+    <_.fcp.AccessibleZoneTabOrder.true...AccessibleZoneTabOrder />
+    <_.fcp.AnimationOnByDefault.true...AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <CascadingFilters />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MapboxVectorStylesAndLayers />
+    <_.fcp.MarkAnimation.true...MarkAnimation />
+    <_.fcp.ObjectModelEncapsulateLegacy.true...ObjectModelEncapsulateLegacy />
+    <_.fcp.ObjectModelExtractV2.true...ObjectModelExtractV2 />
+    <_.fcp.ObjectModelTableType.true...ObjectModelTableType />
+    <_.fcp.ParameterDefaultValues.true...ParameterDefaultValues />
+    <_.fcp.SchemaViewerObjectModel.true...SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.SingleValuePerNestSorting.true...SingleValuePerNestSorting />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <repository-location derived-from="https://public.tableau.com/workbooks/final-MEHJABEEN?rev=1.0" id="final-MEHJABEEN" path="/workbooks" revision="1.1" />
+  <preferences>
+    <preference name="ui.encoding.shelf.height" value="24" />
+    <preference name="ui.shelf.height" value="26" />
+  </preferences>
+  <_.fcp.AnimationOnByDefault.false...style>
+    <_.fcp.AnimationOnByDefault.false..._.fcp.MarkAnimation.true...style-rule element="animation">
+      <_.fcp.AnimationOnByDefault.false...format attr="animation-on" value="ao-on" />
+    </_.fcp.AnimationOnByDefault.false..._.fcp.MarkAnimation.true...style-rule>
+  </_.fcp.AnimationOnByDefault.false...style>
+  <datasources>
+    <datasource hasconnection="false" inline="true" name="Parameters" version="18.1">
+      <aliases enabled="yes" />
+      <column _.fcp.ParameterDefaultValues.true...source-field="[federated.0enelq61e035rc11asoct16nmub1].[Region]" caption="Primary Region" datatype="string" name="[Parameter 1]" param-domain-type="list" role="measure" type="nominal" value="&quot;North India&quot;">
+        <calculation class="tableau" formula="&quot;North India&quot;" />
+      </column>
+      <column _.fcp.ParameterDefaultValues.true...source-field="[federated.0enelq61e035rc11asoct16nmub1].[Region]" caption="Secondary Region" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;West India&quot;">
+        <calculation class="tableau" formula="&quot;West India&quot;" />
+      </column>
+    </datasource>
+    <datasource caption="Orders (Sample - Superstore)" inline="true" name="federated.0enelq61e035rc11asoct16nmub1" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="Indian Superstore" name="excel-direct.1oh4yoa1jy2cvf17xlcju0xss9bm">
+            <connection class="excel-direct" cleaning="no" compat="no" dataRefreshTime="" interpretationMode="0" validate="no" workgroup-auth-mode="as-is" filename="cleaned_superstore_tableau.xlsx" />
+          </named-connection>
+        </named-connections>
+        <_.fcp.ObjectModelEncapsulateLegacy.false...relation connection="excel-direct.1oh4yoa1jy2cvf17xlcju0xss9bm" name="Orders" table="[Orders$]" type="table">
+          <columns gridOrigin="A1:U9995:no:A1:U9995:0" header="yes" outcome="6">
+            <column datatype="integer" name="Row ID" ordinal="0" />
+            <column datatype="string" name="Order ID" ordinal="1" />
+            <column datatype="date" name="Order Date" ordinal="2" />
+            <column datatype="date" name="Ship Date" ordinal="3" />
+            <column datatype="string" name="Ship Mode" ordinal="4" />
+            <column datatype="string" name="Customer ID" ordinal="5" />
+            <column datatype="string" name="Customer Name" ordinal="6" />
+            <column datatype="string" name="Segment" ordinal="7" />
+            <column datatype="string" name="Country" ordinal="8" />
+            <column datatype="string" name="City" ordinal="9" />
+            <column datatype="string" name="State" ordinal="10" />
+            <column datatype="integer" name="Postal Code" ordinal="11" />
+            <column datatype="string" name="Region" ordinal="12" />
+            <column datatype="string" name="Product ID" ordinal="13" />
+            <column datatype="string" name="Category" ordinal="14" />
+            <column datatype="string" name="Sub-Category" ordinal="15" />
+            <column datatype="string" name="Product Name" ordinal="16" />
+            <column datatype="real" name="Sales" ordinal="17" />
+            <column datatype="integer" name="Quantity" ordinal="18" />
+            <column datatype="real" name="Discount" ordinal="19" />
+            <column datatype="real" name="Profit" ordinal="20" />
+          </columns>
+        </_.fcp.ObjectModelEncapsulateLegacy.false...relation>
+        <_.fcp.ObjectModelEncapsulateLegacy.true...relation connection="excel-direct.1oh4yoa1jy2cvf17xlcju0xss9bm" name="Orders" table="[Orders$]" type="table">
+          <columns gridOrigin="A1:U9995:no:A1:U9995:0" header="yes" outcome="6">
+            <column datatype="integer" name="Row ID" ordinal="0" />
+            <column datatype="string" name="Order ID" ordinal="1" />
+            <column datatype="date" name="Order Date" ordinal="2" />
+            <column datatype="date" name="Ship Date" ordinal="3" />
+            <column datatype="string" name="Ship Mode" ordinal="4" />
+            <column datatype="string" name="Customer ID" ordinal="5" />
+            <column datatype="string" name="Customer Name" ordinal="6" />
+            <column datatype="string" name="Segment" ordinal="7" />
+            <column datatype="string" name="Country" ordinal="8" />
+            <column datatype="string" name="City" ordinal="9" />
+            <column datatype="string" name="State" ordinal="10" />
+            <column datatype="integer" name="Postal Code" ordinal="11" />
+            <column datatype="string" name="Region" ordinal="12" />
+            <column datatype="string" name="Product ID" ordinal="13" />
+            <column datatype="string" name="Category" ordinal="14" />
+            <column datatype="string" name="Sub-Category" ordinal="15" />
+            <column datatype="string" name="Product Name" ordinal="16" />
+            <column datatype="real" name="Sales" ordinal="17" />
+            <column datatype="integer" name="Quantity" ordinal="18" />
+            <column datatype="real" name="Discount" ordinal="19" />
+            <column datatype="real" name="Profit" ordinal="20" />
+          </columns>
+        </_.fcp.ObjectModelEncapsulateLegacy.true...relation>
+        <metadata-records>
+          <metadata-record class="capability">
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="integer" name="context">0</attribute>
+              <attribute datatype="string" name="gridOrigin">"A1:U9995:no:A1:U9995:0"</attribute>
+              <attribute datatype="boolean" name="header">true</attribute>
+              <attribute datatype="integer" name="outcome">6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Row ID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Row ID]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Row ID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"I8"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Order ID</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Order ID]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Order ID</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RIN_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"WSTR"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Order Date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[Order Date]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Order Date</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"DATE"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Ship Date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[Ship Date]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Ship Date</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"DATE"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Ship Mode</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Ship Mode]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Ship Mode</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RIN_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"WSTR"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Customer ID</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Customer ID]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Customer ID</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RIN_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"WSTR"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Customer Name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Customer Name]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Customer Name</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RIN_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"WSTR"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Segment</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Segment]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Segment</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RIN_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"WSTR"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Country</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Country]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Country</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RIN_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"WSTR"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>City</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[City]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>City</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RIN_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"WSTR"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>State</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[State]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>State</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RIN_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"WSTR"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Postal Code</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Postal Code]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Postal Code</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"I8"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Region</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Region]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Region</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RIN_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"WSTR"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Product ID</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Product ID]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Product ID</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RIN_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"WSTR"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Category</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Category]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Category</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RIN_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"WSTR"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Sub-Category</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Sub-Category]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Sub-Category</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RIN_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"WSTR"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Product Name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Product Name]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Product Name</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag="1" name="LEN_RIN_S2" />
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"WSTR"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Sales</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Sales]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Sales</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"R8"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Quantity</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Quantity]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Quantity</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"I8"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Discount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Discount]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Discount</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"R8"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Profit</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Profit]</local-name>
+            <parent-name>[Orders]</parent-name>
+            <remote-alias>Profit</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="DebugRemoteType">"R8"</attribute>
+            </attributes>
+            <_.fcp.ObjectModelEncapsulateLegacy.true...object-id>[Orders_C28BDAB1F811478F811FBCBB7DDAED86]</_.fcp.ObjectModelEncapsulateLegacy.true...object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column datatype="string" name="[:Measure Names]" role="dimension" type="nominal">
+        <aliases>
+          <alias key="&quot;[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]&quot;" value="Total Sales" />
+        </aliases>
+      </column>
+      <column caption="Minimum Sales" datatype="real" name="[Calculation_908319815711154176]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="MIN([Sales])" />
+      </column>
+      <column caption="Maximum Sales" datatype="real" name="[Calculation_908319815713398785]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="MAX([Sales])" />
+      </column>
+      <column caption="Average Sales per order" datatype="real" name="[Calculation_908319815713542146]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="AVG([Sales])" />
+      </column>
+      <column caption="Number of Customers" datatype="integer" name="[Calculation_908319815713669123]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="COUNTD([Customer Name])" />
+      </column>
+      <column caption="Number of Orders" datatype="integer" name="[Calculation_908319815713935364]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="COUNTD([Order ID])" />
+      </column>
+      <column caption="Number of Products in Sale" datatype="integer" name="[Calculation_908319815714398213]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="COUNTD([Product ID])" />
+      </column>
+      <column caption="First Order Date" datatype="date" name="[Calculation_908319815716257798]" role="measure" type="ordinal">
+        <calculation class="tableau" formula="DATE(DATEPARSE(&quot;YYYY-MM-DD&quot;, STR(MIN([Order Date]))))" />
+      </column>
+      <column datatype="string" name="[City]" role="dimension" semantic-role="[City].[Name]" type="nominal" />
+      <column datatype="string" name="[Country]" role="dimension" semantic-role="[Country].[ISO3166_2]" type="nominal" />
+      <column aggregation="Sum" datatype="integer" default-format="*00000" name="[Postal Code]" role="dimension" semantic-role="[ZipCode].[Name]" type="ordinal" />
+      <column datatype="string" name="[Region]" role="dimension" type="nominal" />
+      <column datatype="integer" name="[Row ID]" role="dimension" type="ordinal" />
+      <column datatype="real" name="[Sales]" role="measure" type="quantitative" />
+      <column datatype="string" name="[State]" role="dimension" semantic-role="[State].[Name]" type="nominal" />
+      <_.fcp.ObjectModelTableType.true...column caption="Orders" datatype="table" name="[__tableau_internal_object_id__].[Orders_C28BDAB1F811478F811FBCBB7DDAED86]" role="measure" type="quantitative" />
+      <column-instance column="[Country]" derivation="None" name="[none:Country:nk]" pivot="key" type="nominal" />
+      <column-instance column="[Region]" derivation="None" name="[none:Region:nk]" pivot="key" type="nominal" />
+      <column-instance column="[State]" derivation="None" name="[none:State:nk]" pivot="key" type="nominal" />
+      <column-instance column="[Sales]" derivation="Sum" name="[sum:Sales:qk]" pivot="key" type="quantitative" />
+      <group hidden="true" name="[Exclusions (Country,Region,State)]" name-style="unqualified" ns0:auto-column="exclude">
+        <groupfilter function="crossjoin">
+          <groupfilter function="level-members" level="[none:Country:nk]" />
+          <groupfilter function="level-members" level="[none:Region:nk]" />
+          <groupfilter function="level-members" level="[none:State:nk]" />
+        </groupfilter>
+      </group>
+      <drill-paths>
+        <drill-path name="Location">
+          <field>[Country]</field>
+          <field>[Region]</field>
+          <field>[State]</field>
+          <field>[City]</field>
+          <field>[Postal Code]</field>
+        </drill-path>
+      </drill-paths>
+      <extract _.fcp.ObjectModelExtractV2.true...object-id="" _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific="false" count="-1" enabled="true" units="records">
+        <connection access_mode="readonly" author-locale="en_GB" class="hyper" dbname="Data/TableauTemp/TEMP_0i6i7bi1ga7xqk10y8dnm1pr4a10.hyper" default-settings="hyper" schema="Extract" sslmode="" tablename="Extract" username="">
+          <_.fcp.ObjectModelEncapsulateLegacy.false...relation name="Extract" table="[Extract].[Extract]" type="table" />
+          <_.fcp.ObjectModelEncapsulateLegacy.true...relation name="Extract" table="[Extract].[Extract]" type="table" />
+          <metadata-records>
+            <metadata-record class="column">
+              <remote-name>Row ID</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Row ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Row ID</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Orders</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>9994</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Order ID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Order ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Order ID</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3173</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="1" name="LEN_RIN_S2" />
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Order Date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Order Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Order Date</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Orders</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>1392</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Ship Date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Ship Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Ship Date</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Orders</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>1487</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Ship Mode</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Ship Mode]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Ship Mode</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="1" name="LEN_RIN_S2" />
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Customer ID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Customer ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Customer ID</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1048</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="1" name="LEN_RIN_S2" />
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Customer Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Customer Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Customer Name</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1048</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="1" name="LEN_RIN_S2" />
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Segment</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Segment]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Segment</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="1" name="LEN_RIN_S2" />
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Country</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Country]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Country</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="1" name="LEN_RIN_S2" />
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>City</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[City]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>City</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>500</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="1" name="LEN_RIN_S2" />
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>State</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[State]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>State</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>51</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="1" name="LEN_RIN_S2" />
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Postal Code</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Postal Code]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Postal Code</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Orders</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>610</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Region</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="1" name="LEN_RIN_S2" />
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Product ID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Product ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Product ID</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2051</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="1" name="LEN_RIN_S2" />
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Category</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Category]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Category</remote-alias>
+              <ordinal>14</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="1" name="LEN_RIN_S2" />
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Sub-Category</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Sub-Category]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Sub-Category</remote-alias>
+              <ordinal>15</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>17</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="1" name="LEN_RIN_S2" />
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Product Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Product Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Product Name</remote-alias>
+              <ordinal>16</ordinal>
+              <family>Orders</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2025</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag="1" name="LEN_RIN_S2" />
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Sales</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Sales]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Sales</remote-alias>
+              <ordinal>17</ordinal>
+              <family>Orders</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3481</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Quantity</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Quantity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Quantity</remote-alias>
+              <ordinal>18</ordinal>
+              <family>Orders</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Discount</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Discount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Discount</remote-alias>
+              <ordinal>19</ordinal>
+              <family>Orders</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>11</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class="column">
+              <remote-name>Profit</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Profit]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Profit</remote-alias>
+              <ordinal>20</ordinal>
+              <family>Orders</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3859</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout _.fcp.SchemaViewerObjectModel.false...dim-percentage="0.5" _.fcp.SchemaViewerObjectModel.false...measure-percentage="0.4" dim-ordering="alphabetic" measure-ordering="alphabetic" show-structure="true" />
+      <style>
+        <style-rule element="mark">
+          <encoding attr="color" field="[none:Region:nk]" type="palette">
+            <map to="#76b7b2">
+              <bucket>"West India"</bucket>
+            </map>
+            <map to="#e15759">
+              <bucket>"South India"</bucket>
+            </map>
+            <map to="#edc948">
+              <bucket>"East India"</bucket>
+            </map>
+            <map to="#f28e2b">
+              <bucket>"North India"</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key="[Country].[Name]" value="&quot;India&quot;" />
+        <semantic-value key="[State].[Name]" value="%null%" />
+      </semantic-values>
+      <_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+        <objects>
+          <object caption="Orders" id="Orders_C28BDAB1F811478F811FBCBB7DDAED86">
+            <properties context="">
+              <relation connection="excel-direct.1oh4yoa1jy2cvf17xlcju0xss9bm" name="Orders" table="[Orders$]" type="table">
+                <columns gridOrigin="A1:U9995:no:A1:U9995:0" header="yes" outcome="6">
+                  <column datatype="integer" name="Row ID" ordinal="0" />
+                  <column datatype="string" name="Order ID" ordinal="1" />
+                  <column datatype="date" name="Order Date" ordinal="2" />
+                  <column datatype="date" name="Ship Date" ordinal="3" />
+                  <column datatype="string" name="Ship Mode" ordinal="4" />
+                  <column datatype="string" name="Customer ID" ordinal="5" />
+                  <column datatype="string" name="Customer Name" ordinal="6" />
+                  <column datatype="string" name="Segment" ordinal="7" />
+                  <column datatype="string" name="Country" ordinal="8" />
+                  <column datatype="string" name="City" ordinal="9" />
+                  <column datatype="string" name="State" ordinal="10" />
+                  <column datatype="integer" name="Postal Code" ordinal="11" />
+                  <column datatype="string" name="Region" ordinal="12" />
+                  <column datatype="string" name="Product ID" ordinal="13" />
+                  <column datatype="string" name="Category" ordinal="14" />
+                  <column datatype="string" name="Sub-Category" ordinal="15" />
+                  <column datatype="string" name="Product Name" ordinal="16" />
+                  <column datatype="real" name="Sales" ordinal="17" />
+                  <column datatype="integer" name="Quantity" ordinal="18" />
+                  <column datatype="real" name="Discount" ordinal="19" />
+                  <column datatype="real" name="Profit" ordinal="20" />
+                </columns>
+              </relation>
+            </properties>
+            <properties context="extract">
+              <relation name="Extract" table="[Extract].[Extract]" type="table" />
+            </properties>
+          </object>
+        </objects>
+      </_.fcp.ObjectModelEncapsulateLegacy.true...object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name="Tableau" />
+  </mapsources>
+  <actions>
+    <action caption="Highlight 1 (generated)" name="[Action1_A9A4A0D4946444D7B13E16ABEF042303]">
+      <activation auto-clear="true" type="on-select" />
+      <source type="sheet" worksheet="SECONDARY REGION" />
+      <command command="tsc:brush">
+        <param name="field-captions" value="State" />
+        <param name="target" value="SECONDARY REGION" />
+      </command>
+    </action>
+    <action caption="Highlight 2 (generated)" name="[Action2_E84867304BCE4031B686F8B8B21782C7]">
+      <activation auto-clear="true" type="on-select" />
+      <source type="sheet" worksheet="PRIMARY REGION" />
+      <command command="tsc:brush">
+        <param name="field-captions" value="State" />
+        <param name="target" value="PRIMARY REGION" />
+      </command>
+    </action>
+    <action caption="Go to URL" name="[Action3_83438AAD9BAE4239AFFA0E3DE637016D]">
+      <source dashboard="SALES COMPARISON BY REGION" type="sheet" />
+      <link caption="" expression="https://en.wikipedia.org/wiki/[state]" />
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name="PRIMARY BARS">
+      <repository-location derived-from="https://public.tableau.com/workbooks/SALESCOMPARISIONBYREGION-MEHJABEEN/85402766?rev=" id="PRIMARYBARS" path="/workbooks/final-MEHJABEEN" revision="" />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Orders (Sample - Superstore)" name="federated.0enelq61e035rc11asoct16nmub1" />
+            <datasource name="Parameters" />
+          </datasources>
+          <datasource-dependencies datasource="Parameters">
+            <column _.fcp.ParameterDefaultValues.true...source-field="[federated.0enelq61e035rc11asoct16nmub1].[Region]" caption="Primary Region" datatype="string" name="[Parameter 1]" param-domain-type="list" role="measure" type="nominal" value="&quot;North India&quot;">
+              <calculation class="tableau" formula="&quot;North India&quot;" />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource="federated.0enelq61e035rc11asoct16nmub1">
+            <column datatype="string" name="[Region]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Sales]" role="measure" type="quantitative" />
+            <column datatype="string" name="[Sub-Category]" role="dimension" type="nominal" />
+            <column-instance column="[Region]" derivation="None" name="[none:Region:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Sub-Category]" derivation="None" name="[none:Sub-Category:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Sales]" derivation="Sum" name="[sum:Sales:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]">
+            <groupfilter expression="[Parameters].[Parameter 1]=[Region]" function="filter" ns0:ui-marker="filter-by">
+              <groupfilter function="level-members" level="[none:Region:nk]" ns0:ui-enumeration="all" ns0:ui-marker="enumerate" />
+            </groupfilter>
+          </filter>
+          <_.fcp.SingleValuePerNestSorting.true...single-value-per-nest-shelf-sorts>
+            <single-value-per-nest-shelf-sort dimension-to-sort="[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]" direction="ASC" is-on-innermost-dimension="true" measure-to-sort-by="[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]" shelf="rows" />
+          </_.fcp.SingleValuePerNestSorting.true...single-value-per-nest-shelf-sorts>
+          <slices>
+            <column>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="axis">
+            <format attr="display" class="0" field="[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]" scope="cols" value="false" />
+          </style-rule>
+          <style-rule element="label">
+            <format attr="display" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]" value="false" />
+          </style-rule>
+          <style-rule element="table">
+            <format attr="background-color" value="#000000" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Automatic" />
+            <encodings>
+              <color column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]</rows>
+        <cols>[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]</cols>
+      </table>
+      <simple-id uuid="{C9B12602-B5FC-4A55-AA1A-FF215881B799}" />
+    </worksheet>
+    <worksheet name="PRIMARY INFORMATION">
+      <repository-location derived-from="https://public.tableau.com/workbooks/SALESCOMPARISIONBYREGION-MEHJABEEN/85402761?rev=" id="PRIMARYINFORMATION" path="/workbooks/final-MEHJABEEN" revision="" />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Orders (Sample - Superstore)" name="federated.0enelq61e035rc11asoct16nmub1" />
+            <datasource name="Parameters" />
+          </datasources>
+          <datasource-dependencies datasource="Parameters">
+            <column _.fcp.ParameterDefaultValues.true...source-field="[federated.0enelq61e035rc11asoct16nmub1].[Region]" caption="Primary Region" datatype="string" name="[Parameter 1]" param-domain-type="list" role="measure" type="nominal" value="&quot;North India&quot;">
+              <calculation class="tableau" formula="&quot;North India&quot;" />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource="federated.0enelq61e035rc11asoct16nmub1">
+            <column caption="Minimum Sales" datatype="real" name="[Calculation_908319815711154176]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="MIN([Sales])" />
+            </column>
+            <column caption="Maximum Sales" datatype="real" name="[Calculation_908319815713398785]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="MAX([Sales])" />
+            </column>
+            <column datatype="string" name="[Category]" role="dimension" type="nominal" />
+            <column datatype="string" name="[Country]" role="dimension" semantic-role="[Country].[ISO3166_2]" type="nominal" />
+            <column datatype="string" name="[Region]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Sales]" role="measure" type="quantitative" />
+            <column datatype="string" name="[Sub-Category]" role="dimension" type="nominal" />
+            <column-instance column="[Category]" derivation="Attribute" name="[attr:Category:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Country]" derivation="Attribute" name="[attr:Country:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Region]" derivation="Attribute" name="[attr:Region:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Region]" derivation="None" name="[none:Region:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Sub-Category]" derivation="None" name="[none:Sub-Category:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Sales]" derivation="Sum" name="[sum:Sales:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Calculation_908319815711154176]" derivation="User" name="[usr:Calculation_908319815711154176:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Calculation_908319815713398785]" derivation="User" name="[usr:Calculation_908319815713398785:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]">
+            <groupfilter function="union" ns0:op="manual">
+              <groupfilter function="member" level="[:Measure Names]" member="&quot;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713398785:qk]&quot;" />
+              <groupfilter function="member" level="[:Measure Names]" member="&quot;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815711154176:qk]&quot;" />
+              <groupfilter function="member" level="[:Measure Names]" member="&quot;[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]&quot;" />
+            </groupfilter>
+          </filter>
+          <manual-sort column="[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]" direction="ASC">
+            <dictionary>
+              <bucket>"[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]"</bucket>
+              <bucket>"[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713398785:qk]"</bucket>
+              <bucket>"[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815711154176:qk]"</bucket>
+            </dictionary>
+          </manual-sort>
+          <filter class="categorical" column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]">
+            <groupfilter expression="[Parameters].[Parameter 1]=[Region]" function="filter" ns0:ui-marker="filter-by">
+              <groupfilter function="level-members" level="[none:Region:nk]" ns0:ui-enumeration="all" ns0:ui-marker="enumerate" />
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort="[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]" direction="DESC" is-on-innermost-dimension="true" measure-to-sort-by="[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]" shelf="rows" />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</column>
+            <column>[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="width" field="[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]" value="74" />
+            <format attr="height" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]" value="21" />
+            <format attr="text-format" field="[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713398785:qk]" value="C1033%" />
+            <format attr="text-format" field="[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815711154176:qk]" value="C1033%" />
+            <format attr="text-format" field="[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]" value="C1033%" />
+          </style-rule>
+          <style-rule element="header">
+            <format attr="background-color" value="#000000" />
+            <format attr="band-color" scope="rows" value="#000000" />
+            <format attr="band-color" scope="cols" value="#000000" />
+            <format attr="background-color" field="[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]" value="#000000" />
+          </style-rule>
+          <style-rule element="field-labels">
+            <format attr="font-weight" value="normal" />
+            <format attr="background-color" value="#000000" />
+          </style-rule>
+          <style-rule element="field-labels-decoration">
+            <format attr="text-align" value="center" />
+            <format attr="text-orientation" value="0" />
+            <format attr="vertical-align" value="center" />
+            <format attr="wrap" value="on" />
+            <format attr="font-weight" value="bold" />
+            <format attr="background-color" value="#000000" />
+          </style-rule>
+          <style-rule element="field-labels-spanner">
+            <format attr="color" scope="cols" value="#000000" />
+            <format attr="background-color" scope="cols" value="#000000" />
+            <format attr="background-color" scope="rows" value="#000000" />
+          </style-rule>
+          <style-rule element="label">
+            <format attr="display" field="[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]" value="true" />
+            <format attr="wrap" field="[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]" value="on" />
+            <format attr="vertical-align" field="[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]" value="center" />
+            <format attr="font-weight" field="[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]" value="bold" />
+          </style-rule>
+          <style-rule element="pane">
+            <format attr="background-color" value="#000000" />
+            <format attr="band-color" scope="rows" value="#000000" />
+            <format attr="band-color" scope="cols" value="#000000" />
+          </style-rule>
+          <style-rule element="table">
+            <format attr="background-color" value="#000000" />
+            <format attr="band-size" scope="rows" value="0" />
+            <format attr="band-size" scope="cols" value="0" />
+          </style-rule>
+          <style-rule element="worksheet">
+            <format attr="font-size" value="8" />
+            <format attr="font-weight" value="bold" />
+            <format attr="font-style" value="normal" />
+            <format attr="color" value="#ff557f" />
+          </style-rule>
+          <style-rule element="gridline">
+            <format attr="line-visibility" scope="rows" value="on" />
+            <format attr="line-pattern-only" scope="rows" value="solid" />
+            <format attr="stroke-color" scope="rows" value="#f2f2f2" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Automatic" />
+            <encodings>
+              <tooltip column="[federated.0enelq61e035rc11asoct16nmub1].[attr:Category:nk]" />
+              <tooltip column="[federated.0enelq61e035rc11asoct16nmub1].[attr:Region:nk]" />
+              <tooltip column="[federated.0enelq61e035rc11asoct16nmub1].[attr:Country:nk]" />
+              <text column="[federated.0enelq61e035rc11asoct16nmub1].[Multiple Values]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+              </style-rule>
+              <style-rule element="pane">
+                <format attr="minwidth" value="-1" />
+                <format attr="maxwidth" value="-1" />
+                <format attr="minheight" value="-1" />
+                <format attr="maxheight" value="-1" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]</rows>
+        <cols>[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid="{C1E1CA8B-B608-4A7F-83C2-90AE5D9A662F}" />
+    </worksheet>
+    <worksheet name="PRIMARY REGION">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="1" fontcolor="#59a14f">PRIMARY REGION</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from="https://public.tableau.com/workbooks/SALESCOMPARISIONBYREGION-MEHJABEEN/85402757?rev=" id="PRIMARYREGION" path="/workbooks/final-MEHJABEEN" revision="" />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Orders (Sample - Superstore)" name="federated.0enelq61e035rc11asoct16nmub1" />
+            <datasource name="Parameters" />
+          </datasources>
+          <mapsources>
+            <mapsource name="Tableau" />
+          </mapsources>
+          <datasource-dependencies datasource="Parameters">
+            <column _.fcp.ParameterDefaultValues.true...source-field="[federated.0enelq61e035rc11asoct16nmub1].[Region]" caption="Primary Region" datatype="string" name="[Parameter 1]" param-domain-type="list" role="measure" type="nominal" value="&quot;North India&quot;">
+              <calculation class="tableau" formula="&quot;North India&quot;" />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource="federated.0enelq61e035rc11asoct16nmub1">
+            <column datatype="string" name="[Region]" role="dimension" type="nominal" />
+            <column datatype="string" name="[State]" role="dimension" semantic-role="[State].[Name]" type="nominal" />
+            <column-instance column="[Region]" derivation="None" name="[none:Region:nk]" pivot="key" type="nominal" />
+            <column-instance column="[State]" derivation="None" name="[none:State:nk]" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]">
+            <groupfilter expression="[Parameters].[Parameter 1]=[Region]" function="filter" ns0:ui-marker="filter-by">
+              <groupfilter function="level-members" level="[none:Region:nk]" ns0:ui-enumeration="all" ns0:ui-marker="enumerate" />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="map-layer">
+            <format attr="enabled" id="b01002_001e" value="false" />
+            <format attr="enabled" id="b01002_002e" value="false" />
+            <format attr="enabled" id="b01002_003e" value="false" />
+            <format attr="enabled" id="dp02_0001e" value="false" />
+            <format attr="enabled" id="dp02_0015e" value="false" />
+            <format attr="enabled" id="dp03_0027e_plus_dp03_0029e" value="false" />
+            <format attr="enabled" id="dp03_0028e" value="false" />
+            <format attr="enabled" id="dp03_0030e_plus_dp03_0031e" value="false" />
+            <format attr="enabled" id="dp03_0062e" value="false" />
+            <format attr="enabled" id="dp03_0088e" value="false" />
+            <format attr="enabled" id="dp04_0001e" value="false" />
+            <format attr="enabled" id="dp04_0046e" value="false" />
+            <format attr="enabled" id="dp04_0047e" value="false" />
+            <format attr="enabled" id="dp04_0089e" value="false" />
+            <format attr="enabled" id="dp05_0001e" value="false" />
+            <format attr="enabled" id="dp05_0002e_div_dp05_0003e" value="false" />
+            <format attr="enabled" id="dp05_0032e" value="false" />
+            <format attr="enabled" id="dp05_0033e" value="false" />
+            <format attr="enabled" id="dp05_0034e" value="false" />
+            <format attr="enabled" id="dp05_0039e" value="false" />
+            <format attr="enabled" id="dp05_0047e" value="false" />
+            <format attr="enabled" id="dp05_0053e" value="false" />
+            <format attr="enabled" id="dp05_0066e" value="false" />
+            <format attr="enabled" id="dp05_0077e" value="false" />
+          </style-rule>
+          <style-rule element="map">
+            <format attr="washout" value="0" />
+            <format attr="map-style" value="dark" />
+          </style-rule>
+          <style-rule element="map-data-layer">
+            <format attr="palette" value="tableau-map-blue-green-light" />
+            <format attr="geo-area-type" value="State" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Multipolygon" />
+            <encodings>
+              <color column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" />
+              <text column="[federated.0enelq61e035rc11asoct16nmub1].[none:State:nk]" />
+              <lod column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" />
+              <lod column="[federated.0enelq61e035rc11asoct16nmub1].[none:State:nk]" />
+              <geometry column="[federated.0enelq61e035rc11asoct16nmub1].[Geometry (generated)]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0enelq61e035rc11asoct16nmub1].[Latitude (generated)]</rows>
+        <cols>[federated.0enelq61e035rc11asoct16nmub1].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid="{D625AE9B-057F-4E86-AFDC-8526B127EE78}" />
+    </worksheet>
+    <worksheet name="PRIMARY SPARKLINES">
+      <repository-location derived-from="https://public.tableau.com/workbooks/SALESCOMPARISIONBYREGION-MEHJABEEN/85402763?rev=" id="PRIMARYSPARKLINES" path="/workbooks/final-MEHJABEEN" revision="" />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Orders (Sample - Superstore)" name="federated.0enelq61e035rc11asoct16nmub1" />
+            <datasource name="Parameters" />
+          </datasources>
+          <datasource-dependencies datasource="Parameters">
+            <column _.fcp.ParameterDefaultValues.true...source-field="[federated.0enelq61e035rc11asoct16nmub1].[Region]" caption="Primary Region" datatype="string" name="[Parameter 1]" param-domain-type="list" role="measure" type="nominal" value="&quot;North India&quot;">
+              <calculation class="tableau" formula="&quot;North India&quot;" />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource="federated.0enelq61e035rc11asoct16nmub1">
+            <column datatype="date" name="[Order Date]" role="dimension" type="ordinal" />
+            <column datatype="string" name="[Region]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Sales]" role="measure" type="quantitative" />
+            <column datatype="string" name="[Sub-Category]" role="dimension" type="nominal" />
+            <column-instance column="[Region]" derivation="None" name="[none:Region:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Sub-Category]" derivation="None" name="[none:Sub-Category:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Sales]" derivation="Sum" name="[sum:Sales:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Order Date]" derivation="Day-Trunc" name="[tdy:Order Date:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]">
+            <groupfilter expression="[Parameters].[Parameter 1]=[Region]" function="filter" ns0:ui-marker="filter-by">
+              <groupfilter function="level-members" level="[none:Region:nk]" ns0:ui-enumeration="all" ns0:ui-marker="enumerate" />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="axis">
+            <format attr="display" class="0" field="[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]" scope="rows" value="false" />
+            <format attr="display" class="0" field="[federated.0enelq61e035rc11asoct16nmub1].[tdy:Order Date:qk]" scope="cols" value="false" />
+          </style-rule>
+          <style-rule element="label">
+            <format attr="display" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]" value="false" />
+          </style-rule>
+          <style-rule element="table">
+            <format attr="background-color" value="#000000" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Automatic" />
+            <encodings>
+              <color column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" />
+              <lod column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk] * [federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk])</rows>
+        <cols>[federated.0enelq61e035rc11asoct16nmub1].[tdy:Order Date:qk]</cols>
+        <pages>
+          <column>[Parameters].[Parameter 1]</column>
+        </pages>
+        <page-trail-options enabled="true" mark-color-auto="false" mark-type="manual" size="15" start="90" />
+      </table>
+      <simple-id uuid="{521C4B13-4682-4E8B-9D34-01E7BB8A50D8}" />
+    </worksheet>
+    <worksheet name="PRIMARY TOP DATA">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="1" fontcolor="#ff557f" italic="true" underline="true">PRIMARY REGION</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from="https://public.tableau.com/workbooks/SALESCOMPARISIONBYREGION-MEHJABEEN/85402759?rev=" id="PRIMARYTOPDATA" path="/workbooks/final-MEHJABEEN" revision="" />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Orders (Sample - Superstore)" name="federated.0enelq61e035rc11asoct16nmub1" />
+            <datasource name="Parameters" />
+          </datasources>
+          <datasource-dependencies datasource="Parameters">
+            <column _.fcp.ParameterDefaultValues.true...source-field="[federated.0enelq61e035rc11asoct16nmub1].[Region]" caption="Primary Region" datatype="string" name="[Parameter 1]" param-domain-type="list" role="measure" type="nominal" value="&quot;North India&quot;">
+              <calculation class="tableau" formula="&quot;North India&quot;" />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource="federated.0enelq61e035rc11asoct16nmub1">
+            <column caption="Average Sales per order" datatype="real" name="[Calculation_908319815713542146]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="AVG([Sales])" />
+            </column>
+            <column caption="Number of Customers" datatype="integer" name="[Calculation_908319815713669123]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="COUNTD([Customer Name])" />
+            </column>
+            <column caption="Number of Orders" datatype="integer" name="[Calculation_908319815713935364]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="COUNTD([Order ID])" />
+            </column>
+            <column caption="Number of Products in Sale" datatype="integer" name="[Calculation_908319815714398213]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="COUNTD([Product ID])" />
+            </column>
+            <column caption="First Order Date" datatype="date" name="[Calculation_908319815716257798]" role="measure" type="ordinal">
+              <calculation class="tableau" formula="DATE(DATEPARSE(&quot;YYYY-MM-DD&quot;, STR(MIN([Order Date]))))" />
+            </column>
+            <column datatype="string" name="[Customer Name]" role="dimension" type="nominal" />
+            <column datatype="date" name="[Order Date]" role="dimension" type="ordinal" />
+            <column datatype="string" name="[Order ID]" role="dimension" type="nominal" />
+            <column datatype="string" name="[Product ID]" role="dimension" type="nominal" />
+            <column datatype="string" name="[Region]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Sales]" role="measure" type="quantitative" />
+            <column datatype="string" name="[State]" role="dimension" semantic-role="[State].[Name]" type="nominal" />
+            <column-instance column="[Region]" derivation="None" name="[none:Region:nk]" pivot="key" type="nominal" />
+            <column-instance column="[State]" derivation="None" name="[none:State:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Sales]" derivation="Sum" name="[sum:Sales:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Calculation_908319815713542146]" derivation="User" name="[usr:Calculation_908319815713542146:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Calculation_908319815713669123]" derivation="User" name="[usr:Calculation_908319815713669123:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Calculation_908319815713935364]" derivation="User" name="[usr:Calculation_908319815713935364:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Calculation_908319815714398213]" derivation="User" name="[usr:Calculation_908319815714398213:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Calculation_908319815716257798]" derivation="User" name="[usr:Calculation_908319815716257798:ok]" pivot="key" type="ordinal" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]">
+            <groupfilter expression="[Parameters].[Parameter 1]=[Region]" function="filter" ns0:ui-marker="filter-by">
+              <groupfilter function="level-members" level="[none:Region:nk]" ns0:ui-enumeration="all" ns0:ui-marker="enumerate" />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="width" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="346" />
+            <format attr="height" value="175" />
+            <format attr="width" field="[federated.0enelq61e035rc11asoct16nmub1].[none:State:nk]" value="16" />
+            <format attr="text-format" field="[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]" value="C1033%" />
+            <format attr="text-format" field="[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]" value="C1033%" />
+            <format attr="wrap" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="on" />
+            <format attr="vertical-align" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="center" />
+            <format attr="text-align" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="center" />
+            <format attr="color" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="#ff557f" />
+          </style-rule>
+          <style-rule element="header">
+            <format attr="vertical-align" data-class="subtotal" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="center" />
+            <format attr="wrap" data-class="subtotal" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="on" />
+            <format attr="text-align" data-class="subtotal" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="center" />
+            <format attr="background-color" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="#ff557f" />
+          </style-rule>
+          <style-rule element="label">
+            <format attr="display" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="true" />
+            <format attr="vertical-align" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="center" />
+            <format attr="text-align" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="left" />
+          </style-rule>
+          <style-rule element="table">
+            <format attr="background-color" value="#000000" />
+          </style-rule>
+          <style-rule element="worksheet">
+            <format attr="display-field-labels" scope="cols" value="false" />
+          </style-rule>
+          <style-rule element="annotation">
+            <format attr="fill-color" id="annotation_2" value="#f9e9e0e6" />
+            <format attr="fill-color" id="annotation_3" value="#f9e9e0e6" />
+            <format attr="fill-color" id="annotation_0" value="#f9e9e0e6" />
+            <format attr="line-end-size" id="annotation_0" value="largest" />
+            <format attr="stroke-size" id="annotation_0" value="1" />
+            <format attr="line-visibility" id="annotation_0" value="on" />
+            <format attr="line-pattern-only" id="annotation_0" value="solid" />
+            <format attr="rounding" id="annotation_0" value="medium" />
+            <format attr="fill-color" id="annotation_1" value="#000000e6" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Automatic" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <encodings>
+              <color column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" />
+              <text column="[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]" />
+              <text column="[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]" />
+              <text column="[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]" />
+              <text column="[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713669123:qk]" />
+              <text column="[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713935364:qk]" />
+              <text column="[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815714398213:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="size" value="1" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+              <style-rule element="pane">
+                <format attr="minwidth" value="-1" />
+                <format attr="maxwidth" value="-1" />
+                <format attr="minheight" value="-1" />
+                <format attr="maxheight" value="-1" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</cols>
+        <annotations>
+          <annotation class="point" id="0" mark-position="1" pullback="0" text-width="335">
+            <formatted-text>
+              <run fontalignment="0" fontcolor="#787878">First Order Date: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Total Sales: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Average Sales: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Number of Customer: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713669123:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Number of Orders: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713935364:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Number of Products in Sale: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815714398213:qk]&gt;</run>
+            </formatted-text>
+            <point>
+              <visual-coordinate class="mark">
+                <tuple-reference>
+                  <tuple-descriptor>
+                    <pane-descriptor>
+                      <x-fields>
+                        <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+                      </x-fields>
+                      <y-fields />
+                    </pane-descriptor>
+                    <columns>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713669123:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713935364:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815714398213:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]</field>
+                    </columns>
+                  </tuple-descriptor>
+                  <tuple>
+                    <value>"West India"</value>
+                    <value>725457.82450000185</value>
+                    <value>686</value>
+                    <value>1611</value>
+                    <value>1509</value>
+                    <value>226.49323275054695</value>
+                    <value>#2014-01-06#</value>
+                  </tuple>
+                </tuple-reference>
+              </visual-coordinate>
+            </point>
+            <body x="-174" y="-25" />
+          </annotation>
+          <annotation class="point" id="1" mark-position="1" pullback="12" text-width="334">
+            <formatted-text>
+              <run fontalignment="0" fontcolor="#ff557f">First Order Date: </run>
+              <run bold="true" fontalignment="0" fontcolor="#ff557f">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#ff557f">Total Sales: </run>
+              <run bold="true" fontalignment="0" fontcolor="#ff557f">&lt;[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#ff557f">Average Sales: </run>
+              <run bold="true" fontalignment="0" fontcolor="#ff557f">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#ff557f">Number of Customer: </run>
+              <run bold="true" fontalignment="0" fontcolor="#ff557f">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713669123:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#ff557f">Number of Orders: </run>
+              <run bold="true" fontalignment="0" fontcolor="#ff557f">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713935364:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#ff557f">Number of Products in Sale: </run>
+              <run bold="true" fontalignment="0" fontcolor="#ff557f">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815714398213:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+            </formatted-text>
+            <point>
+              <visual-coordinate class="mark">
+                <tuple-reference>
+                  <tuple-descriptor>
+                    <pane-descriptor>
+                      <x-fields>
+                        <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+                      </x-fields>
+                      <y-fields />
+                    </pane-descriptor>
+                    <columns>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713669123:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713935364:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815714398213:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]</field>
+                    </columns>
+                  </tuple-descriptor>
+                  <tuple>
+                    <value>"North India"</value>
+                    <value>501239.89080000145</value>
+                    <value>629</value>
+                    <value>1175</value>
+                    <value>1310</value>
+                    <value>215.7726606973747</value>
+                    <value>#2014-01-03#</value>
+                  </tuple>
+                </tuple-reference>
+              </visual-coordinate>
+            </point>
+            <body x="-164" y="-16" />
+          </annotation>
+          <annotation class="point" id="2" mark-position="1" pullback="12" text-width="334">
+            <formatted-text>
+              <run fontalignment="0" fontcolor="#787878">First Order Date: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Total Sales: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Average Sales: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Number of Customer: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713669123:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Number of Orders: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713935364:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Number of Products in Sale: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815714398213:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+            </formatted-text>
+            <point>
+              <visual-coordinate class="mark">
+                <tuple-reference>
+                  <tuple-descriptor>
+                    <pane-descriptor>
+                      <x-fields>
+                        <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+                      </x-fields>
+                      <y-fields />
+                    </pane-descriptor>
+                    <columns>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713669123:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713935364:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815714398213:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]</field>
+                    </columns>
+                  </tuple-descriptor>
+                  <tuple>
+                    <value>"East India"</value>
+                    <value>678781.23999999894</value>
+                    <value>674</value>
+                    <value>1401</value>
+                    <value>1422</value>
+                    <value>238.33610955056142</value>
+                    <value>#2014-01-05#</value>
+                  </tuple>
+                </tuple-reference>
+              </visual-coordinate>
+            </point>
+            <body x="54" y="-20" />
+          </annotation>
+          <annotation class="point" id="3" mark-position="1" pullback="12" text-width="338">
+            <formatted-text>
+              <run fontalignment="0" fontcolor="#787878">First Order Date: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Total Sales: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Average Sales: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Number of Customer: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713669123:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Number of Orders: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713935364:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Number of Products in Sale: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815714398213:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+            </formatted-text>
+            <point>
+              <visual-coordinate class="mark">
+                <tuple-reference>
+                  <tuple-descriptor>
+                    <pane-descriptor>
+                      <x-fields>
+                        <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+                      </x-fields>
+                      <y-fields />
+                    </pane-descriptor>
+                    <columns>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713669123:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713935364:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815714398213:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]</field>
+                    </columns>
+                  </tuple-descriptor>
+                  <tuple>
+                    <value>"South India"</value>
+                    <value>391721.90500000032</value>
+                    <value>512</value>
+                    <value>822</value>
+                    <value>1057</value>
+                    <value>241.80364506172859</value>
+                    <value>#2014-01-06#</value>
+                  </tuple>
+                </tuple-reference>
+              </visual-coordinate>
+            </point>
+            <body x="52" y="-20" />
+          </annotation>
+        </annotations>
+      </table>
+      <simple-id uuid="{9EA15D9A-5339-4DE0-A9E3-5A6642101922}" />
+    </worksheet>
+    <worksheet name="SECONDARY BARS">
+      <repository-location derived-from="https://public.tableau.com/workbooks/SALESCOMPARISIONBYREGION-MEHJABEEN/85402767?rev=" id="SECONDARYBARS" path="/workbooks/final-MEHJABEEN" revision="" />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Orders (Sample - Superstore)" name="federated.0enelq61e035rc11asoct16nmub1" />
+            <datasource name="Parameters" />
+          </datasources>
+          <datasource-dependencies datasource="Parameters">
+            <column _.fcp.ParameterDefaultValues.true...source-field="[federated.0enelq61e035rc11asoct16nmub1].[Region]" caption="Secondary Region" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;West India&quot;">
+              <calculation class="tableau" formula="&quot;West India&quot;" />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource="federated.0enelq61e035rc11asoct16nmub1">
+            <column datatype="string" name="[Region]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Sales]" role="measure" type="quantitative" />
+            <column datatype="string" name="[Sub-Category]" role="dimension" type="nominal" />
+            <column-instance column="[Region]" derivation="None" name="[none:Region:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Sub-Category]" derivation="None" name="[none:Sub-Category:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Sales]" derivation="Sum" name="[sum:Sales:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]">
+            <groupfilter expression="[Parameters].[Parameter 2]=[Region]" function="filter" ns0:ui-marker="filter-by">
+              <groupfilter function="level-members" level="[none:Region:nk]" ns0:ui-enumeration="all" ns0:ui-marker="enumerate" />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="axis">
+            <format attr="display" class="0" field="[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]" scope="cols" value="false" />
+          </style-rule>
+          <style-rule element="label">
+            <format attr="display" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]" value="false" />
+          </style-rule>
+          <style-rule element="table">
+            <format attr="background-color" value="#000000" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Automatic" />
+            <encodings>
+              <color column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]</rows>
+        <cols>[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]</cols>
+      </table>
+      <simple-id uuid="{9C36130E-E109-452E-8FF2-889C5B3C7B11}" />
+    </worksheet>
+    <worksheet name="SECONDARY INFORMATION">
+      <repository-location derived-from="https://public.tableau.com/workbooks/SALESCOMPARISIONBYREGION-MEHJABEEN/85402762?rev=" id="SECONDARYINFORMATION" path="/workbooks/final-MEHJABEEN" revision="" />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Orders (Sample - Superstore)" name="federated.0enelq61e035rc11asoct16nmub1" />
+            <datasource name="Parameters" />
+          </datasources>
+          <datasource-dependencies datasource="Parameters">
+            <column _.fcp.ParameterDefaultValues.true...source-field="[federated.0enelq61e035rc11asoct16nmub1].[Region]" caption="Secondary Region" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;West India&quot;">
+              <calculation class="tableau" formula="&quot;West India&quot;" />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource="federated.0enelq61e035rc11asoct16nmub1">
+            <column caption="Minimum Sales" datatype="real" name="[Calculation_908319815711154176]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="MIN([Sales])" />
+            </column>
+            <column caption="Maximum Sales" datatype="real" name="[Calculation_908319815713398785]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="MAX([Sales])" />
+            </column>
+            <column datatype="string" name="[Category]" role="dimension" type="nominal" />
+            <column datatype="string" name="[Country]" role="dimension" semantic-role="[Country].[ISO3166_2]" type="nominal" />
+            <column datatype="string" name="[Region]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Sales]" role="measure" type="quantitative" />
+            <column datatype="string" name="[Sub-Category]" role="dimension" type="nominal" />
+            <column-instance column="[Category]" derivation="Attribute" name="[attr:Category:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Country]" derivation="Attribute" name="[attr:Country:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Region]" derivation="Attribute" name="[attr:Region:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Region]" derivation="None" name="[none:Region:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Sub-Category]" derivation="None" name="[none:Sub-Category:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Sales]" derivation="Sum" name="[sum:Sales:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Calculation_908319815711154176]" derivation="User" name="[usr:Calculation_908319815711154176:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Calculation_908319815713398785]" derivation="User" name="[usr:Calculation_908319815713398785:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]">
+            <groupfilter function="union" ns0:op="manual">
+              <groupfilter function="member" level="[:Measure Names]" member="&quot;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713398785:qk]&quot;" />
+              <groupfilter function="member" level="[:Measure Names]" member="&quot;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815711154176:qk]&quot;" />
+              <groupfilter function="member" level="[:Measure Names]" member="&quot;[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]&quot;" />
+            </groupfilter>
+          </filter>
+          <manual-sort column="[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]" direction="ASC">
+            <dictionary>
+              <bucket>"[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]"</bucket>
+              <bucket>"[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713398785:qk]"</bucket>
+              <bucket>"[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815711154176:qk]"</bucket>
+            </dictionary>
+          </manual-sort>
+          <filter class="categorical" column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]">
+            <groupfilter expression="[Parameters].[Parameter 2]=[Region]" function="filter" ns0:ui-marker="filter-by">
+              <groupfilter function="level-members" level="[none:Region:nk]" ns0:ui-enumeration="all" ns0:ui-marker="enumerate" />
+            </groupfilter>
+          </filter>
+          <_.fcp.SingleValuePerNestSorting.true...single-value-per-nest-shelf-sorts>
+            <single-value-per-nest-shelf-sort dimension-to-sort="[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]" direction="ASC" is-on-innermost-dimension="true" measure-to-sort-by="[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]" shelf="rows" />
+          </_.fcp.SingleValuePerNestSorting.true...single-value-per-nest-shelf-sorts>
+          <slices>
+            <column>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</column>
+            <column>[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="width" field="[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]" value="82" />
+            <format attr="text-format" field="[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713398785:qk]" value="C1033%" />
+            <format attr="text-format" field="[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815711154176:qk]" value="C1033%" />
+            <format attr="text-format" field="[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]" value="C1033%" />
+            <format attr="font-size" value="8" />
+            <format attr="color" value="#59a14f" />
+          </style-rule>
+          <style-rule element="header">
+            <format attr="background-color" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]" value="#000000" />
+            <format attr="background-color" value="#000000" />
+            <format attr="background-color" data-class="subtotal" value="#000000" />
+            <format attr="band-color" scope="rows" value="#000000" />
+            <format attr="band-color" scope="cols" value="#000000" />
+            <format attr="background-color" field="[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]" value="#000000" />
+          </style-rule>
+          <style-rule element="field-labels">
+            <format attr="font-weight" value="normal" />
+            <format attr="background-color" value="#000000" />
+          </style-rule>
+          <style-rule element="field-labels-decoration">
+            <format attr="text-align" value="center" />
+            <format attr="text-orientation" value="0" />
+            <format attr="vertical-align" value="center" />
+            <format attr="wrap" value="on" />
+            <format attr="font-weight" value="bold" />
+            <format attr="background-color" value="#000000" />
+          </style-rule>
+          <style-rule element="field-labels-spanner">
+            <format attr="color" scope="cols" value="#000000" />
+            <format attr="background-color" scope="rows" value="#000000" />
+          </style-rule>
+          <style-rule element="label">
+            <format attr="display" field="[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]" value="true" />
+            <format attr="wrap" field="[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]" value="on" />
+            <format attr="vertical-align" field="[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]" value="center" />
+            <format attr="font-weight" field="[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]" value="bold" />
+            <format attr="font-size" scope="cols" value="8" />
+            <format attr="color" scope="cols" value="#59a14f" />
+            <format attr="font-size" scope="rows" value="8" />
+            <format attr="color" scope="rows" value="#59a14f" />
+          </style-rule>
+          <style-rule element="pane">
+            <format attr="background-color" value="#000000" />
+            <format attr="band-color" scope="rows" value="#000000" />
+            <format attr="band-color" scope="cols" value="#000000" />
+          </style-rule>
+          <style-rule element="table">
+            <format attr="background-color" value="#000000" />
+            <format attr="band-size" scope="rows" value="1" />
+            <format attr="band-size" scope="cols" value="1" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Automatic" />
+            <encodings>
+              <tooltip column="[federated.0enelq61e035rc11asoct16nmub1].[attr:Category:nk]" />
+              <tooltip column="[federated.0enelq61e035rc11asoct16nmub1].[attr:Region:nk]" />
+              <tooltip column="[federated.0enelq61e035rc11asoct16nmub1].[attr:Country:nk]" />
+              <text column="[federated.0enelq61e035rc11asoct16nmub1].[Multiple Values]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+              </style-rule>
+              <style-rule element="pane">
+                <format attr="minwidth" value="-1" />
+                <format attr="maxwidth" value="-1" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]</rows>
+        <cols>[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid="{DCE8FE00-23E6-4269-BC09-78FB7D2260E0}" />
+    </worksheet>
+    <worksheet name="SECONDARY REGION">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="1" fontcolor="#b07aa1">SECONDARY REGION</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from="https://public.tableau.com/workbooks/SALESCOMPARISIONBYREGION-MEHJABEEN/85402758?rev=" id="SECONDARYREGION" path="/workbooks/final-MEHJABEEN" revision="" />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Orders (Sample - Superstore)" name="federated.0enelq61e035rc11asoct16nmub1" />
+            <datasource name="Parameters" />
+          </datasources>
+          <mapsources>
+            <mapsource name="Tableau" />
+          </mapsources>
+          <datasource-dependencies datasource="Parameters">
+            <column _.fcp.ParameterDefaultValues.true...source-field="[federated.0enelq61e035rc11asoct16nmub1].[Region]" caption="Secondary Region" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;West India&quot;">
+              <calculation class="tableau" formula="&quot;West India&quot;" />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource="federated.0enelq61e035rc11asoct16nmub1">
+            <column datatype="string" name="[Region]" role="dimension" type="nominal" />
+            <column datatype="string" name="[State]" role="dimension" semantic-role="[State].[Name]" type="nominal" />
+            <column-instance column="[Region]" derivation="None" name="[none:Region:nk]" pivot="key" type="nominal" />
+            <column-instance column="[State]" derivation="None" name="[none:State:nk]" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]">
+            <groupfilter expression="[Parameters].[Parameter 2]=[Region]" function="filter" ns0:ui-marker="filter-by">
+              <groupfilter function="level-members" level="[none:Region:nk]" ns0:ui-enumeration="all" ns0:ui-marker="enumerate" />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="map-layer">
+            <format attr="enabled" id="b01002_001e" value="false" />
+            <format attr="enabled" id="b01002_002e" value="false" />
+            <format attr="enabled" id="b01002_003e" value="false" />
+            <format attr="enabled" id="dp02_0001e" value="false" />
+            <format attr="enabled" id="dp02_0015e" value="false" />
+            <format attr="enabled" id="dp03_0027e_plus_dp03_0029e" value="false" />
+            <format attr="enabled" id="dp03_0028e" value="false" />
+            <format attr="enabled" id="dp03_0030e_plus_dp03_0031e" value="false" />
+            <format attr="enabled" id="dp03_0062e" value="false" />
+            <format attr="enabled" id="dp03_0088e" value="false" />
+            <format attr="enabled" id="dp04_0001e" value="false" />
+            <format attr="enabled" id="dp04_0046e" value="false" />
+            <format attr="enabled" id="dp04_0047e" value="false" />
+            <format attr="enabled" id="dp04_0089e" value="false" />
+            <format attr="enabled" id="dp05_0001e" value="false" />
+            <format attr="enabled" id="dp05_0002e_div_dp05_0003e" value="false" />
+            <format attr="enabled" id="dp05_0032e" value="false" />
+            <format attr="enabled" id="dp05_0033e" value="false" />
+            <format attr="enabled" id="dp05_0034e" value="false" />
+            <format attr="enabled" id="dp05_0039e" value="false" />
+            <format attr="enabled" id="dp05_0047e" value="false" />
+            <format attr="enabled" id="dp05_0053e" value="false" />
+            <format attr="enabled" id="dp05_0066e" value="false" />
+            <format attr="enabled" id="dp05_0077e" value="false" />
+          </style-rule>
+          <style-rule element="map">
+            <format attr="washout" value="0" />
+            <format attr="map-style" value="dark" />
+          </style-rule>
+          <style-rule element="map-data-layer">
+            <format attr="palette" value="tableau-map-blue-green-light" />
+            <format attr="geo-area-type" value="State" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Multipolygon" />
+            <encodings>
+              <color column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" />
+              <text column="[federated.0enelq61e035rc11asoct16nmub1].[none:State:nk]" />
+              <lod column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" />
+              <lod column="[federated.0enelq61e035rc11asoct16nmub1].[none:State:nk]" />
+              <geometry column="[federated.0enelq61e035rc11asoct16nmub1].[Geometry (generated)]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0enelq61e035rc11asoct16nmub1].[Latitude (generated)]</rows>
+        <cols>[federated.0enelq61e035rc11asoct16nmub1].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid="{6A726A2F-4C60-43C2-9BF4-4ED935E98D3A}" />
+    </worksheet>
+    <worksheet name="SECONDARY SPARKLINES">
+      <repository-location derived-from="https://public.tableau.com/workbooks/SALESCOMPARISIONBYREGION-MEHJABEEN/85402764?rev=" id="SECONDARYSPARKLINES" path="/workbooks/final-MEHJABEEN" revision="" />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Orders (Sample - Superstore)" name="federated.0enelq61e035rc11asoct16nmub1" />
+            <datasource name="Parameters" />
+          </datasources>
+          <datasource-dependencies datasource="Parameters">
+            <column _.fcp.ParameterDefaultValues.true...source-field="[federated.0enelq61e035rc11asoct16nmub1].[Region]" caption="Secondary Region" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;West India&quot;">
+              <calculation class="tableau" formula="&quot;West India&quot;" />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource="federated.0enelq61e035rc11asoct16nmub1">
+            <column datatype="date" name="[Order Date]" role="dimension" type="ordinal" />
+            <column datatype="string" name="[Region]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Sales]" role="measure" type="quantitative" />
+            <column datatype="string" name="[Sub-Category]" role="dimension" type="nominal" />
+            <column-instance column="[Region]" derivation="None" name="[none:Region:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Sub-Category]" derivation="None" name="[none:Sub-Category:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Sales]" derivation="Sum" name="[sum:Sales:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Order Date]" derivation="Day-Trunc" name="[tdy:Order Date:qk]" pivot="key" type="quantitative" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]">
+            <groupfilter expression="[Parameters].[Parameter 2]=[Region]" function="filter" ns0:ui-marker="filter-by">
+              <groupfilter function="level-members" level="[none:Region:nk]" ns0:ui-enumeration="all" ns0:ui-marker="enumerate" />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="axis">
+            <format attr="display" class="0" field="[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]" scope="rows" value="false" />
+            <format attr="display" class="0" field="[federated.0enelq61e035rc11asoct16nmub1].[tdy:Order Date:qk]" scope="cols" value="false" />
+          </style-rule>
+          <style-rule element="label">
+            <format attr="display" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]" value="false" />
+          </style-rule>
+          <style-rule element="table">
+            <format attr="background-color" value="#000000" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="shape" value=":filled/right-triangle" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk] * [federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk])</rows>
+        <cols>[federated.0enelq61e035rc11asoct16nmub1].[tdy:Order Date:qk]</cols>
+        <pages>
+          <column>[Parameters].[Parameter 2]</column>
+        </pages>
+        <page-trail-options enabled="true" line-color-auto="false" lines="true" mark-type="all" marks="false" />
+      </table>
+      <simple-id uuid="{7D56D2B2-54B6-4203-9F78-B6EB6F4B264E}" />
+    </worksheet>
+    <worksheet name="SECONDARY TOP DATA">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="1" fontcolor="#59a14f" italic="true" underline="true">SECONDARY REGION</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from="https://public.tableau.com/workbooks/SALESCOMPARISIONBYREGION-MEHJABEEN/85402760?rev=" id="SECONDARYTOPDATA" path="/workbooks/final-MEHJABEEN" revision="" />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Orders (Sample - Superstore)" name="federated.0enelq61e035rc11asoct16nmub1" />
+            <datasource name="Parameters" />
+          </datasources>
+          <datasource-dependencies datasource="Parameters">
+            <column _.fcp.ParameterDefaultValues.true...source-field="[federated.0enelq61e035rc11asoct16nmub1].[Region]" caption="Secondary Region" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;West India&quot;">
+              <calculation class="tableau" formula="&quot;West India&quot;" />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource="federated.0enelq61e035rc11asoct16nmub1">
+            <column caption="Average Sales per order" datatype="real" name="[Calculation_908319815713542146]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="AVG([Sales])" />
+            </column>
+            <column caption="Number of Customers" datatype="integer" name="[Calculation_908319815713669123]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="COUNTD([Customer Name])" />
+            </column>
+            <column caption="Number of Orders" datatype="integer" name="[Calculation_908319815713935364]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="COUNTD([Order ID])" />
+            </column>
+            <column caption="Number of Products in Sale" datatype="integer" name="[Calculation_908319815714398213]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="COUNTD([Product ID])" />
+            </column>
+            <column caption="First Order Date" datatype="date" name="[Calculation_908319815716257798]" role="measure" type="ordinal">
+              <calculation class="tableau" formula="DATE(DATEPARSE(&quot;YYYY-MM-DD&quot;, STR(MIN([Order Date]))))" />
+            </column>
+            <column datatype="string" name="[Customer Name]" role="dimension" type="nominal" />
+            <column datatype="date" name="[Order Date]" role="dimension" type="ordinal" />
+            <column datatype="string" name="[Order ID]" role="dimension" type="nominal" />
+            <column datatype="string" name="[Product ID]" role="dimension" type="nominal" />
+            <column datatype="string" name="[Region]" role="dimension" type="nominal" />
+            <column datatype="real" name="[Sales]" role="measure" type="quantitative" />
+            <column datatype="string" name="[State]" role="dimension" semantic-role="[State].[Name]" type="nominal" />
+            <column-instance column="[Region]" derivation="None" name="[none:Region:nk]" pivot="key" type="nominal" />
+            <column-instance column="[State]" derivation="None" name="[none:State:nk]" pivot="key" type="nominal" />
+            <column-instance column="[Sales]" derivation="Sum" name="[sum:Sales:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Calculation_908319815713542146]" derivation="User" name="[usr:Calculation_908319815713542146:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Calculation_908319815713669123]" derivation="User" name="[usr:Calculation_908319815713669123:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Calculation_908319815713935364]" derivation="User" name="[usr:Calculation_908319815713935364:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Calculation_908319815714398213]" derivation="User" name="[usr:Calculation_908319815714398213:qk]" pivot="key" type="quantitative" />
+            <column-instance column="[Calculation_908319815716257798]" derivation="User" name="[usr:Calculation_908319815716257798:ok]" pivot="key" type="ordinal" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]">
+            <groupfilter expression="[Parameters].[Parameter 2]=[Region]" function="filter" ns0:ui-marker="filter-by">
+              <groupfilter function="level-members" level="[none:Region:nk]" ns0:ui-enumeration="all" ns0:ui-marker="enumerate" />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="cell">
+            <format attr="width" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="335" />
+            <format attr="height" value="175" />
+            <format attr="width" field="[federated.0enelq61e035rc11asoct16nmub1].[none:State:nk]" value="16" />
+            <format attr="text-format" field="[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]" value="C1033%" />
+            <format attr="text-format" field="[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]" value="C1033%" />
+            <format attr="wrap" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="on" />
+            <format attr="vertical-align" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="center" />
+            <format attr="text-align" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="center" />
+            <format attr="color" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="#ff557f" />
+          </style-rule>
+          <style-rule element="header">
+            <format attr="vertical-align" data-class="subtotal" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="center" />
+            <format attr="wrap" data-class="subtotal" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="on" />
+            <format attr="text-align" data-class="subtotal" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="center" />
+            <format attr="background-color" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="#00aa00" />
+          </style-rule>
+          <style-rule element="label">
+            <format attr="display" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="true" />
+            <format attr="vertical-align" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="center" />
+            <format attr="text-align" field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" value="left" />
+          </style-rule>
+          <style-rule element="table">
+            <format attr="background-color" value="#000000" />
+          </style-rule>
+          <style-rule element="worksheet">
+            <format attr="display-field-labels" scope="cols" value="false" />
+          </style-rule>
+          <style-rule element="annotation">
+            <format attr="fill-color" id="annotation_1" value="#f9e9e0e6" />
+            <format attr="fill-color" id="annotation_2" value="#f9e9e0e6" />
+            <format attr="fill-color" id="annotation_3" value="#f9e9e0e6" />
+            <format attr="rounding" id="annotation_1" value="medium" />
+            <format attr="line-end-size" id="annotation_1" value="largest" />
+            <format attr="fill-color" id="annotation_0" value="#000000e6" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Automatic" />
+            <mark-sizing mark-sizing-setting="marks-scaling-off" />
+            <encodings>
+              <color column="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" />
+              <text column="[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]" />
+              <text column="[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]" />
+              <text column="[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]" />
+              <text column="[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713669123:qk]" />
+              <text column="[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713935364:qk]" />
+              <text column="[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815714398213:qk]" />
+            </encodings>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="size" value="1" />
+                <format attr="mark-labels-show" value="true" />
+              </style-rule>
+              <style-rule element="pane">
+                <format attr="minwidth" value="-1" />
+                <format attr="maxwidth" value="-1" />
+                <format attr="minheight" value="-1" />
+                <format attr="maxheight" value="-1" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</cols>
+        <annotations>
+          <annotation class="point" id="0" mark-position="1" pullback="0" text-width="335">
+            <formatted-text>
+              <run fontalignment="0" fontcolor="#59a14f">First Order Date: </run>
+              <run bold="true" fontalignment="0" fontcolor="#59a14f">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#59a14f">Total Sales: </run>
+              <run bold="true" fontalignment="0" fontcolor="#59a14f">&lt;[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#59a14f">Average Sales: </run>
+              <run bold="true" fontalignment="0" fontcolor="#59a14f">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#59a14f">Number of Customer: </run>
+              <run bold="true" fontalignment="0" fontcolor="#59a14f">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713669123:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#59a14f">Number of Orders: </run>
+              <run bold="true" fontalignment="0" fontcolor="#59a14f">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713935364:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#59a14f">Number of Products in Sale: </run>
+              <run bold="true" fontalignment="0" fontcolor="#59a14f">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815714398213:qk]&gt;</run>
+            </formatted-text>
+            <point>
+              <visual-coordinate class="mark">
+                <tuple-reference>
+                  <tuple-descriptor>
+                    <pane-descriptor>
+                      <x-fields>
+                        <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+                      </x-fields>
+                      <y-fields />
+                    </pane-descriptor>
+                    <columns>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713669123:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713935364:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815714398213:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]</field>
+                    </columns>
+                  </tuple-descriptor>
+                  <tuple>
+                    <value>"West India"</value>
+                    <value>725457.82450000185</value>
+                    <value>686</value>
+                    <value>1611</value>
+                    <value>1509</value>
+                    <value>226.49323275054695</value>
+                    <value>#2014-01-06#</value>
+                  </tuple>
+                </tuple-reference>
+              </visual-coordinate>
+            </point>
+            <body x="-165" y="-13" />
+          </annotation>
+          <annotation class="point" id="1" mark-position="1" pullback="0" text-width="331">
+            <formatted-text>
+              <run fontalignment="0" fontcolor="#787878">First Order Date: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Total Sales: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Average Sales: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Number of Customer: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713669123:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Number of Orders: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713935364:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Number of Products in Sale: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815714398213:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+            </formatted-text>
+            <point>
+              <visual-coordinate class="mark">
+                <tuple-reference>
+                  <tuple-descriptor>
+                    <pane-descriptor>
+                      <x-fields>
+                        <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+                      </x-fields>
+                      <y-fields />
+                    </pane-descriptor>
+                    <columns>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713669123:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713935364:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815714398213:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]</field>
+                    </columns>
+                  </tuple-descriptor>
+                  <tuple>
+                    <value>"North India"</value>
+                    <value>501239.89080000145</value>
+                    <value>629</value>
+                    <value>1175</value>
+                    <value>1310</value>
+                    <value>215.7726606973747</value>
+                    <value>#2014-01-03#</value>
+                  </tuple>
+                </tuple-reference>
+              </visual-coordinate>
+            </point>
+            <body x="-90" y="-20" />
+          </annotation>
+          <annotation class="point" id="2" mark-position="1" pullback="12" text-width="331">
+            <formatted-text>
+              <run fontalignment="0" fontcolor="#787878">First Order Date: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Total Sales: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Average Sales: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Number of Customer: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713669123:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Number of Orders: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713935364:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Number of Products in Sale: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815714398213:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+            </formatted-text>
+            <point>
+              <visual-coordinate class="mark">
+                <tuple-reference>
+                  <tuple-descriptor>
+                    <pane-descriptor>
+                      <x-fields>
+                        <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+                      </x-fields>
+                      <y-fields />
+                    </pane-descriptor>
+                    <columns>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713669123:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713935364:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815714398213:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]</field>
+                    </columns>
+                  </tuple-descriptor>
+                  <tuple>
+                    <value>"East India"</value>
+                    <value>678781.23999999894</value>
+                    <value>674</value>
+                    <value>1401</value>
+                    <value>1422</value>
+                    <value>238.33610955056142</value>
+                    <value>#2014-01-05#</value>
+                  </tuple>
+                </tuple-reference>
+              </visual-coordinate>
+            </point>
+            <body x="55" y="-20" />
+          </annotation>
+          <annotation class="point" id="3" mark-position="1" pullback="12" text-width="332">
+            <formatted-text>
+              <run fontalignment="0" fontcolor="#787878">First Order Date: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Total Sales: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Average Sales: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Number of Customer: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713669123:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Number of Orders: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713935364:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+              <run fontalignment="0" fontcolor="#787878">Number of Products in Sale: </run>
+              <run bold="true" fontalignment="0">&lt;[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815714398213:qk]&gt;</run>
+              <run fontalignment="0">Æ
+</run>
+            </formatted-text>
+            <point>
+              <visual-coordinate class="mark">
+                <tuple-reference>
+                  <tuple-descriptor>
+                    <pane-descriptor>
+                      <x-fields>
+                        <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+                      </x-fields>
+                      <y-fields />
+                    </pane-descriptor>
+                    <columns>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[sum:Sales:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713669123:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713935364:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815714398213:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815713542146:qk]</field>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]</field>
+                    </columns>
+                  </tuple-descriptor>
+                  <tuple>
+                    <value>"South India"</value>
+                    <value>391721.90500000032</value>
+                    <value>512</value>
+                    <value>822</value>
+                    <value>1057</value>
+                    <value>241.80364506172859</value>
+                    <value>#2014-01-06#</value>
+                  </tuple>
+                </tuple-reference>
+              </visual-coordinate>
+            </point>
+            <body x="55" y="-20" />
+          </annotation>
+        </annotations>
+      </table>
+      <simple-id uuid="{4F1473B4-76C3-4CC5-B3C3-5D85229A6B06}" />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard _.fcp.AccessibleZoneTabOrder.true...enable-sort-zone-taborder="true" name="SALES COMPARISON BY REGION">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontalignment="1" fontcolor="#f28e2b" fontsize="24" italic="true" underline="true">SALES COMPARISON BY REGION</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from="https://public.tableau.com/workbooks/SALESCOMPARISIONBYREGION-MEHJABEEN/85403132?rev=" id="SALESCOMPARISONBYREGION" path="/workbooks/final-MEHJABEEN" revision="" />
+      <style>
+        <style-rule element="table">
+          <format attr="background-color" value="#000000" />
+        </style-rule>
+      </style>
+      <size sizing-mode="automatic" />
+      <datasources>
+        <datasource name="Parameters" />
+      </datasources>
+      <datasource-dependencies datasource="Parameters">
+        <column _.fcp.ParameterDefaultValues.true...source-field="[federated.0enelq61e035rc11asoct16nmub1].[Region]" caption="Primary Region" datatype="string" name="[Parameter 1]" param-domain-type="list" role="measure" type="nominal" value="&quot;North India&quot;">
+          <calculation class="tableau" formula="&quot;North India&quot;" />
+        </column>
+        <column _.fcp.ParameterDefaultValues.true...source-field="[federated.0enelq61e035rc11asoct16nmub1].[Region]" caption="Secondary Region" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;West India&quot;">
+          <calculation class="tableau" formula="&quot;West India&quot;" />
+        </column>
+      </datasource-dependencies>
+      <zones>
+        <zone h="100000" id="4" type-v2="layout-basic" w="100000" x="0" y="0">
+          <zone h="97766" id="11" param="vert" type-v2="layout-flow" w="98848" x="576" y="1117">
+            <zone h="7262" id="12" type-v2="title" w="98848" x="576" y="1117">
+              <zone-style>
+                <format attr="border-color" value="#000000" />
+                <format attr="border-style" value="none" />
+                <format attr="border-width" value="0" />
+                <format attr="margin" value="4" />
+              </zone-style>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr="border-color" value="#000000" />
+            <format attr="border-style" value="none" />
+            <format attr="border-width" value="0" />
+            <format attr="margin" value="8" />
+          </zone-style>
+        </zone>
+        <zone h="6145" id="9" mode="compact" param="[Parameters].[Parameter 1]" type-v2="paramctrl" w="11519" x="87689" y="38408" />
+        <zone h="31983" id="13" name="PRIMARY REGION" show-title="false" w="20154" x="24073" y="7961" />
+        <zone h="58520" id="16" name="PRIMARY INFORMATION" show-title="false" w="23443" x="700" y="41061" />
+        <zone h="58939" id="19" name="PRIMARY SPARKLINES" show-title="false" w="9867" x="24213" y="41061" />
+        <zone h="59078" id="20" name="PRIMARY BARS" show-title="false" w="10567" x="34220" y="40642" />
+        <zone h="31983" id="21" name="SECONDARY REGION" show-title="false" w="18334" x="68439" y="7961" />
+        <zone h="7402" id="22" mode="compact" param="[Parameters].[Parameter 2]" type-v2="paramctrl" w="11231" x="87833" y="46648" />
+        <zone h="32402" id="23" name="SECONDARY TOP DATA" w="23583" x="44717" y="7542" />
+        <zone h="33380" id="24" name="PRIMARY TOP DATA" w="23542" x="216" y="7821" />
+        <zone h="60056" id="25" name="SECONDARY INFORMATION" show-title="false" w="23303" x="44857" y="40084" />
+        <zone h="60056" id="26" name="SECONDARY SPARKLINES" show-title="false" w="10007" x="68439" y="39804" />
+        <zone h="60196" id="29" name="SECONDARY BARS" show-title="false" w="8957" x="78376" y="39804" />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated="true" name="Phone">
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run bold="true" fontalignment="1" fontcolor="#f28e2b" fontsize="24" italic="true" underline="true">SALES COMPARISON BY REGION</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight="3050" minheight="3050" sizing-mode="vscroll" />
+          <zones>
+            <zone h="100000" id="39" type-v2="layout-basic" w="100000" x="0" y="0">
+              <zone h="97766" id="38" param="vert" type-v2="layout-flow" w="98848" x="576" y="1117">
+                <zone h="7262" id="12" type-v2="title" w="98848" x="576" y="1117">
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone fixed-size="260" h="32402" id="23" is-fixed="true" name="SECONDARY TOP DATA" w="23583" x="44717" y="7542">
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone fixed-size="267" h="33380" id="24" is-fixed="true" name="PRIMARY TOP DATA" w="23542" x="216" y="7821">
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone fixed-size="256" h="31983" id="13" is-fixed="true" name="PRIMARY REGION" show-title="false" w="20154" x="24073" y="7961">
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone fixed-size="256" h="31983" id="21" is-fixed="true" name="SECONDARY REGION" show-title="false" w="18334" x="68439" y="7961">
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone h="6145" id="9" mode="compact" param="[Parameters].[Parameter 1]" type-v2="paramctrl" w="11519" x="87689" y="38408">
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone fixed-size="280" h="60056" id="26" is-fixed="true" name="SECONDARY SPARKLINES" show-title="false" w="10007" x="68439" y="39804">
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone fixed-size="280" h="60196" id="29" is-fixed="true" name="SECONDARY BARS" show-title="false" w="8957" x="78376" y="39804">
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone fixed-size="280" h="60056" id="25" is-fixed="true" name="SECONDARY INFORMATION" show-title="false" w="23303" x="44857" y="40084">
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone fixed-size="280" h="59078" id="20" is-fixed="true" name="PRIMARY BARS" show-title="false" w="10567" x="34220" y="40642">
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone fixed-size="280" h="58520" id="16" is-fixed="true" name="PRIMARY INFORMATION" show-title="false" w="23443" x="700" y="41061">
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone fixed-size="280" h="58939" id="19" is-fixed="true" name="PRIMARY SPARKLINES" show-title="false" w="9867" x="24213" y="41061">
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+                <zone h="7402" id="22" mode="compact" param="[Parameters].[Parameter 2]" type-v2="paramctrl" w="11231" x="87833" y="46648">
+                  <zone-style>
+                    <format attr="border-color" value="#000000" />
+                    <format attr="border-style" value="none" />
+                    <format attr="border-width" value="0" />
+                    <format attr="margin" value="4" />
+                    <format attr="padding" value="0" />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr="border-color" value="#000000" />
+                <format attr="border-style" value="none" />
+                <format attr="border-width" value="0" />
+                <format attr="margin" value="8" />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid="{DBE56A29-7C4C-4C54-B59D-DF2D77D852EB}" />
+    </dashboard>
+  </dashboards>
+  <windows source-height="30">
+    <window class="worksheet" name="PRIMARY REGION">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+        </edge>
+        <edge name="right">
+          <strip size="160">
+            <card pane-specification-id="0" param="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" type="color" />
+            <card mode="compact" param="[Parameters].[Parameter 1]" type="parameter" />
+          </strip>
+        </edge>
+        <edge name="bottom">
+          <strip size="96">
+            <card type="caption" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Country:nk]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:State:nk]</field>
+          </color-one-way>
+        </highlight>
+        <map-scale-visibility value="0" />
+        <default-map-tool-selection tool="2" />
+      </viewpoint>
+      <simple-id uuid="{24240052-1869-4F9F-A831-2345D4D4C23F}" />
+    </window>
+    <window class="worksheet" name="SECONDARY REGION">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+        </edge>
+        <edge name="right">
+          <strip size="160">
+            <card param="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" type="filter" values="cascading" />
+            <card pane-specification-id="0" param="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" type="color" />
+            <card mode="compact" param="[Parameters].[Parameter 2]" type="parameter" />
+          </strip>
+        </edge>
+        <edge name="bottom">
+          <strip size="96">
+            <card type="caption" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Country:nk]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+          </color-one-way>
+        </highlight>
+        <map-scale-visibility value="0" />
+        <default-map-tool-selection tool="2" />
+      </viewpoint>
+      <simple-id uuid="{8577D7E6-3CB7-4864-959B-73B16D3C9917}" />
+    </window>
+    <window class="worksheet" name="PRIMARY TOP DATA">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+        </edge>
+        <edge name="right">
+          <strip size="160">
+            <card param="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" type="filter" values="cascading" />
+            <card pane-specification-id="0" param="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" type="color" />
+            <card mode="compact" param="[Parameters].[Parameter 1]" type="parameter" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[yr:Order Date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid="{3EB47A74-7D09-4D67-BCE8-59B31A0284CE}" />
+    </window>
+    <window class="worksheet" name="SECONDARY TOP DATA">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+        </edge>
+        <edge name="right">
+          <strip size="160">
+            <card param="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" type="filter" values="cascading" />
+            <card pane-specification-id="0" param="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" type="color" />
+            <card mode="compact" param="[Parameters].[Parameter 2]" type="parameter" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[usr:Calculation_908319815716257798:ok]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[yr:Order Date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid="{D5A1ECA3-86EC-4860-8DA9-E7BB02228688}" />
+    </window>
+    <window class="worksheet" name="PRIMARY INFORMATION">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+            <card type="measures" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+        <edge name="right">
+          <strip size="160">
+            <card param="[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]" show-morefewerbutton="false" type="filter" />
+            <card param="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" type="filter" values="cascading" />
+            <card mode="compact" param="[Parameters].[Parameter 1]" type="parameter" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Category:nk]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]</field>
+          </color-one-way>
+        </highlight>
+        <default-map-tool-selection tool="2" />
+      </viewpoint>
+      <simple-id uuid="{A7CE75B6-817B-4FC0-BDEB-DEC3A3FBA25B}" />
+    </window>
+    <window class="worksheet" name="SECONDARY INFORMATION">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+            <card type="measures" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+        <edge name="right">
+          <strip size="160">
+            <card param="[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]" show-morefewerbutton="false" type="filter" />
+            <card param="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" type="filter" values="cascading" />
+            <card mode="compact" param="[Parameters].[Parameter 2]" type="parameter" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[:Measure Names]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Category:nk]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]</field>
+          </color-one-way>
+        </highlight>
+        <default-map-tool-selection tool="2" />
+      </viewpoint>
+      <simple-id uuid="{B195C254-ED91-486F-9CF8-F259B61DED80}" />
+    </window>
+    <window class="worksheet" name="PRIMARY SPARKLINES">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+        <edge name="right">
+          <strip size="160">
+            <card param="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" type="filter" values="cascading" />
+            <card mode="compact" param="[Parameters].[Parameter 1]" type="parameter" />
+            <card type="currpage" />
+            <card pane-specification-id="0" param="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" type="color" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[Parameters].[Parameter 1]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[yr:Order Date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid="{5B962F19-4B85-40EB-988E-28727F0C1CF3}" />
+    </window>
+    <window class="worksheet" name="SECONDARY SPARKLINES">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+        <edge name="right">
+          <strip size="160">
+            <card param="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" type="filter" values="cascading" />
+            <card pane-specification-id="0" param="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" type="color" />
+            <card mode="compact" param="[Parameters].[Parameter 2]" type="parameter" />
+            <card type="currpage" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[Parameters].[Parameter 1]</field>
+            <field>[Parameters].[Parameter 2]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[yr:Order Date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid="{2C2CF00E-48C5-4135-A201-FA9C952DC81E}" />
+    </window>
+    <window class="worksheet" name="PRIMARY BARS">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+        <edge name="right">
+          <strip size="160">
+            <card param="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" type="filter" values="cascading" />
+            <card pane-specification-id="0" param="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" type="color" />
+            <card mode="compact" param="[Parameters].[Parameter 1]" type="parameter" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid="{843F6F1E-2090-4C3E-84DE-B3EF4170939A}" />
+    </window>
+    <window class="worksheet" name="SECONDARY BARS">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages" />
+            <card type="filters" />
+            <card type="marks" />
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="31">
+            <card type="title" />
+          </strip>
+        </edge>
+        <edge name="right">
+          <strip size="160">
+            <card param="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" type="filter" values="cascading" />
+            <card pane-specification-id="0" param="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]" type="color" />
+            <card mode="compact" param="[Parameters].[Parameter 2]" type="parameter" />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+            <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Sub-Category:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid="{11EE3785-2A91-4FDC-BE02-FF57A4742DE4}" />
+    </window>
+    <window class="dashboard" maximized="true" name="SALES COMPARISON BY REGION">
+      <viewpoints>
+        <viewpoint name="PRIMARY BARS">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="PRIMARY INFORMATION">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="PRIMARY REGION">
+          <zoom type="entire-view" />
+          <highlight field="[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]">
+            <bucket-selection />
+          </highlight>
+          <map-scale-visibility value="0" />
+        </viewpoint>
+        <viewpoint name="PRIMARY SPARKLINES">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="PRIMARY TOP DATA">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="SECONDARY BARS">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="SECONDARY INFORMATION">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="SECONDARY REGION">
+          <zoom type="entire-view" />
+          <selection-collection>
+            <tuple-selection>
+              <tuple-reference>
+                <tuple-descriptor>
+                  <pane-descriptor>
+                    <x-fields>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[Longitude (generated)]</field>
+                    </x-fields>
+                    <y-fields>
+                      <field>[federated.0enelq61e035rc11asoct16nmub1].[Latitude (generated)]</field>
+                    </y-fields>
+                  </pane-descriptor>
+                  <columns>
+                    <field>[federated.0enelq61e035rc11asoct16nmub1].[none:Region:nk]</field>
+                    <field>[federated.0enelq61e035rc11asoct16nmub1].[none:State:nk]</field>
+                    <field>[federated.0enelq61e035rc11asoct16nmub1].[Geometry (generated)]</field>
+                    <field>[federated.0enelq61e035rc11asoct16nmub1].[Latitude (generated)]</field>
+                    <field>[federated.0enelq61e035rc11asoct16nmub1].[Longitude (generated)]</field>
+                  </columns>
+                </tuple-descriptor>
+                <tuple>
+                  <value>"West India"</value>
+                  <value>"Montana"</value>
+                  <value>"POLYGON((-116.0492 49,-114.0693 49.0001,-110.005 49.0001,-104.0487 49,-104.0479 48.634,-104.0441 47.9961,-104.0414 47.8627,-104.0454 47.3301,-104.0454 45.9453,-104.044 45.882,-104.04 45.2129,-104.0401 45,-104.0577 44.9974,-105.0384 45.0003,-105.9134 45.0009,-105.9282 44.9936,-106.2636 44.9938,-107.0849 44.9966,-107.2828 45.0012,-107.9118 45.0013,-108.2493 44.9995,-108.6213 45.0003,-109.083 44.9996,-109.1034 45.0059,-109.7987 45.0022,-110.1101 45.0039,-110.1995 44.9962,-110.3627 45.0006,-110.4029 44.9938,-110.7053 44.9923,-110.785 45.003,-111.0552 45.0013,-111.0553 44.6663,-111.049 44.4741,-111.1314 44.4999,-111.1318 44.5326,-111.1807 44.5542,-111.1808 44.569,-111.228 44.5767,-111.2425 44.6124,-111.2192 44.6226,-111.2948 44.7001,-111.3777 44.7517,-111.3939 44.7526,-111.4143 44.7107,-111.4729 44.7092,-111.4688 44.6793,-111.5258 44.6049,-111.5091 44.5632,-111.4693 44.5576,-111.468 44.5399,-111.5153 44.537,-111.548 44.5574,-111.6173 44.5508,-111.7042 44.5602,-111.8215 44.5093,-111.8661 44.5628,-111.9479 44.5568,-111.9788 44.5359,-112.0327 44.5466,-112.0963 44.5232,-112.1365 44.5399,-112.1839 44.5331,-112.2217 44.5435,-112.2289 44.564,-112.2862 44.5685,-112.3192 44.5391,-112.3518 44.5379,-112.3664 44.4674,-112.3869 44.4476,-112.4732 44.48,-112.5003 44.4631,-112.5494 44.4847,-112.6645 44.4865,-112.7179 44.5043,-112.7813 44.4849,-112.8366 44.4261,-112.8138 44.3769,-112.8449 44.3582,-112.9012 44.3987,-112.9511 44.4167,-113.0035 44.4508,-113.0271 44.4957,-113.007 44.5259,-113.0455 44.5439,-113.0398 44.5668,-113.0878 44.5992,-113.0568 44.6187,-113.0678 44.6795,-113.0981 44.6975,-113.1021 44.729,-113.1348 44.7528,-113.1311 44.7724,-113.1794 44.7871,-113.2472 44.823,-113.3405 44.7847,-113.3772 44.8349,-113.4222 44.8378,-113.4551 44.8654,-113.4944 44.9486,-113.4438 44.9599,-113.452 45.0592,-113.4849 45.0634,-113.5201 45.093,-113.5133 45.1152,-113.5563 45.1152,-113.5897 45.1554,-113.5925 45.1847,-113.6369 45.213,-113.6928 45.2643,-113.6789 45.2761,-113.7387 45.3297,-113.7344 45.3924,-113.7741 45.4067,-113.7618 45.4236,-113.7842 45.4549,-113.76 45.4801,-113.766 45.5206,-113.8346 45.5207,-113.8067 45.6021,-113.8622 45.6238,-113.9047 45.6246,-113.938 45.6957,-113.9881 45.7059,-114.0193 45.6929,-114.0138 45.6582,-114.0676 45.6277,-114.0821 45.597,-114.1223 45.5843,-114.1353 45.5575,-114.1928 45.5366,-114.2481 45.5459,-114.249 45.5206,-114.2792 45.4806,-114.345 45.4599,-114.3656 45.4904,-114.4239 45.5096,-114.464 45.5455,-114.5261 45.5708,-114.5648 45.5577,-114.5381 45.6068,-114.561 45.6399,-114.4996 45.669,-114.5152 45.685,-114.5043 45.7217,-114.5479 45.7436,-114.5662 45.7739,-114.5115 45.8296,-114.5093 45.8455,-114.4377 45.8626,-114.4096 45.8515,-114.3882 45.8823,-114.4312 45.9357,-114.4023 45.9578,-114.4116 45.9775,-114.4877 46.0044,-114.467 46.0655,-114.4743 46.1132,-114.5213 46.1253,-114.5148 46.1677,-114.4452 46.1679,-114.4432 46.2029,-114.4667 46.2723,-114.4273 46.2836,-114.4138 46.3359,-114.4225 46.3871,-114.3685 46.4379,-114.4008 46.4785,-114.4003 46.5021,-114.3421 46.5197,-114.3442 46.5901,-114.3226 46.6108,-114.3329 46.6608,-114.358 46.6689,-114.4244 46.6606,-114.4669 46.6317,-114.5418 46.65,-114.5947 46.6335,-114.6357 46.6594,-114.6209 46.7074,-114.675 46.7369,-114.699 46.7402,-114.7511 46.6974,-114.7887 46.714,-114.7651 46.7581,-114.8307 46.7836,-114.8653 46.8143,-114.8961 46.8027,-114.9286 46.8548,-114.927 46.9196,-114.9593 46.9329,-115.0013 46.9719,-115.0479 46.9695,-115.0714 47.0262,-115.1071 47.049,-115.1427 47.1018,-115.1856 47.1298,-115.2437 47.1503,-115.2619 47.1817,-115.3 47.1876,-115.2922 47.2105,-115.3407 47.2628,-115.4093 47.264,-115.4266 47.2802,-115.5293 47.2993,-115.5511 47.3499,-115.6172 47.3825,-115.6438 47.3775,-115.6622 47.4026,-115.7497 47.4404,-115.6929 47.4572,-115.6464 47.4567,-115.6287 47.4796,-115.6867 47.4856,-115.7105 47.5231,-115.7553 47.5514,-115.6876 47.5947,-115.6943 47.6235,-115.7363 47.6548,-115.7226 47.6952,-115.7835 47.7293,-115.8039 47.7585,-115.8246 47.7522,-115.847 47.7843,-115.8523 47.828,-115.9014 47.8431,-115.9832 47.9166,-116.0308 47.9734,-116.0488 47.9772,-116.0498 48.2151,-116.0492 49))"</value>
+                  <value>47.0</value>
+                  <value>-109.75</value>
+                </tuple>
+              </tuple-reference>
+            </tuple-selection>
+          </selection-collection>
+          <floating-toolbar-visibility value="1" />
+          <map-scale-visibility value="0" />
+        </viewpoint>
+        <viewpoint name="SECONDARY SPARKLINES">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="SECONDARY TOP DATA">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <active id="4" />
+      <simple-id uuid="{95F97886-C356-4DD5-97F0-6E83F597C457}" />
+    </window>
+  </windows>
+</workbook>
